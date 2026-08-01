@@ -37,10 +37,18 @@ extensiones = {
 
     ".nes": "roms",
     ".nds": "roms",
-    
-}
 
+}
 p = Path.home()/ "Descargas"
+
+ruta_user = input("Ingrese la ruta de la carpeta a organizar (dejar en blanco para usar la carpeta Descargas): ")
+
+p = Path(ruta_user) if ruta_user else p
+
+
+if not p.exists():
+    print("La carpeta no existe.")
+    exit()
 
 
 for i in carpetas:
