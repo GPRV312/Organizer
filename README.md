@@ -1,8 +1,8 @@
-#Organizador de archivos en python
+# Organizador de archivos en python
 
 este es un proyecto simple que organiza de forma automática archivos según su extensión
 
-##Ejecutar
+## Ejecutar
 
 ```bash
 python organizador.py
