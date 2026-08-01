@@ -34,6 +34,7 @@ extensiones = {
     ".jpg": "imagenes",
     ".png": "imagenes",
     ".gif": "imagenes",
+    ".jpeg": "imagenes",
 
     ".nes": "roms",
     ".nds": "roms",
