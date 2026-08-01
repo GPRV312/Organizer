@@ -14,6 +14,8 @@ extensiones = {
 
     ".mp4": "videos",
     ".avi": "videos",
+    ".mkv": "videos",
+    ".mov": "videos",
 
     ".zip": "zips",
     ".rar": "zips",
